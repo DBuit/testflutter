@@ -1,0 +1,17 @@
+{
+  "project": "testflutter",
+  "platform": "ios",
+  "github": {
+    "owner": "DBuit",
+    "repo": "testflutter"
+  },
+  "ios": {
+    "path": "ios"
+  },
+  "flutter": {
+    "version": "3.44.1",
+    "watch": {}
+  },
+  "reactNative": {},
+  "mobai": {}
+}
